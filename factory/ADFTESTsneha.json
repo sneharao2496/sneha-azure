@@ -1,0 +1,16 @@
+{
+	"name": "ADFTESTsneha",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "aace4788-0418-4b28-8fa7-e77475e75132",
+		"tenantId": "15f8ba60-982a-4132-9976-edcd5d762522"
+	}
+}
